@@ -207,7 +207,7 @@
     </p>
     <div class="cta-row">
       <a class="btn" href="#scan"><span>Request your free Revenue System Scan</span><span class="arrow">→</span></a>
-      <span class="cta-note">10 minutes · no pitch, just findings</span>
+      <span class="cta-note">60-second form · short written findings by email</span>
     </div>
   </section>
 
@@ -237,6 +237,16 @@
         <div class="diag-title">Your site, funnel, and CRM don't actually talk</div>
         <div class="diag-body">A lead can fill a form, book a call, and buy — and your system still can't tell you which ad, which page, or which message actually worked.</div>
       </div>
+    </div>
+  </section>
+
+  <section id="proof">
+    <div class="panel-head">
+      <h2>From 8,000 to 50,000 leads in one year</h2>
+    </div>
+    <div class="diag-card">
+      <div class="diag-title">J The Trader, trading education</div>
+      <div class="diag-body">I started as their virtual assistant and now run their tech: the pages, the CRM and the follow-up. In one year, leads in the system went from 8,000 to 50,000, and yearly revenue went from just over $100K to around $500K. It was a team effort, and I ran the system behind it. Your results will depend on your offer, traffic and team.</div>
     </div>
   </section>
 
@@ -279,6 +289,10 @@
             </div>
           </div>
           <div class="field">
+            <label for="funnel_link">Your website or funnel link</label>
+            <input id="funnel_link" name="funnel_link" type="text" inputmode="url" required autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="yourwebsite.com">
+          </div>
+          <div class="field">
             <label for="biztype">What do you run?</label>
             <select id="biztype" name="biztype" required>
               <option value="" disabled selected>Select one</option>
@@ -287,6 +301,16 @@
               <option>Marketing or creative agency</option>
               <option>Service-based business</option>
               <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="monthly_leads">How many leads do you get a month?</label>
+            <select id="monthly_leads" name="monthly_leads" required>
+              <option value="" disabled selected>Select one</option>
+              <option>None yet</option>
+              <option>1 to 50</option>
+              <option>51 to 200</option>
+              <option>More than 200</option>
             </select>
           </div>
           <div class="field">
@@ -302,14 +326,14 @@
           </div>
           <div class="field">
             <label for="notes">Anything else worth knowing? (optional)</label>
-            <textarea id="notes" name="notes" placeholder="e.g. what CRM/funnel tool you're on, roughly how many leads a month"></textarea>
+            <textarea id="notes" name="notes" placeholder="e.g. what CRM or funnel tool you're on"></textarea>
           </div>
           <div class="submit-row">
             <button class="btn" type="submit"><span>Send my scan request</span><span class="arrow">→</span></button>
             <span class="privacy-note">No spam. Used only to prepare your scan.</span>
           </div>
           <p id="formError" style="display:none; color:var(--warn); font-size:13.5px; margin:12px 0 0;">
-            Something went wrong sending that — please try again in a moment, or email sabir directly.
+            Something went wrong sending that — please try again in a moment, or email <a href="mailto:viralitwithsabir@gmail.com" style="color:inherit">viralitwithsabir@gmail.com</a>.
           </p>
         </form>
       </div>
