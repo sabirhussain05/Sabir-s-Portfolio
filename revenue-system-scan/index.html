@@ -186,6 +186,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1127966666960715');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 
@@ -341,7 +355,7 @@
           </div>
           <div class="submit-row">
             <button class="btn" type="submit"><span>Send my scan request</span><span class="arrow">→</span></button>
-            <span class="privacy-note">No spam. Used only to prepare your scan.</span>
+            <span class="privacy-note">No spam. Used only to prepare your scan. <a href="/privacy/" target="_blank" rel="noopener" style="color:inherit">Privacy</a></span>
           </div>
           <p id="formError" style="display:none; color:var(--warn); font-size:13.5px; margin:12px 0 0;">
             Something went wrong sending that — please try again in a moment, or email <a href="mailto:viralitwithsabir@gmail.com" style="color:inherit">viralitwithsabir@gmail.com</a>.
@@ -380,7 +394,7 @@
   </section>
 
   <footer>
-    <span class="mono">© 2026 Systems with Sabir</span>
+    <span class="mono">© 2026 Systems with Sabir · <a href="/privacy/" style="color:inherit">Privacy</a></span>
     <a class="mono" href="https://www.instagram.com/systemswithsabir/" target="_blank" rel="noopener">@systemswithsabir</a>
   </footer>
 </div>
@@ -441,6 +455,7 @@
             if(diagBody){ diagBody.textContent = PAIN_INFO[code]; }
             formview.style.display = 'none';
             diagnosis.classList.add('show');
+            try{ if(window.fbq){ fbq('track', 'Lead'); } }catch(err){}
           } else {
             throw new Error('bad status');
           }
