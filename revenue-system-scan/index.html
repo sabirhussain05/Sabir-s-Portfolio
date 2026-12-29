@@ -137,6 +137,9 @@
     color:var(--text); font-family:inherit; font-size:15px; padding:12px 13px; width:100%;
   }
   .field textarea{resize:vertical; min-height:76px;}
+  .field.consent-field{display:flex; flex-direction:row; align-items:flex-start; gap:10px;}
+  .field.consent-field input{width:18px; height:18px; flex:none; margin:2px 0 0; padding:0; accent-color:var(--accent);}
+  .field.consent-field label{margin:0; font-family:inherit; font-size:14px; line-height:1.45; text-transform:none; letter-spacing:0;}
   .field input:focus, .field select:focus, .field textarea:focus{outline:2px solid var(--accent); outline-offset:1px;}
   .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
   @media (max-width:560px){ .grid-2{grid-template-columns:1fr;} }
@@ -289,6 +292,14 @@
             </div>
           </div>
           <div class="field">
+            <label for="phone">Phone or WhatsApp number (optional)</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 000 0000">
+          </div>
+          <div class="field consent-field">
+            <input id="contact_ok" name="contact_ok" type="checkbox" value="Yes">
+            <label for="contact_ok">Yes, Sabir can call, text or WhatsApp me about this scan.</label>
+          </div>
+          <div class="field">
             <label for="funnel_link">Your website or funnel link</label>
             <input id="funnel_link" name="funnel_link" type="text" inputmode="url" required autocomplete="url" autocapitalize="none" spellcheck="false" placeholder="yourwebsite.com">
           </div>
@@ -342,6 +353,8 @@
           <div class="mark">✓</div>
           <h3 id="diagTitle">Here's what's likely going on</h3>
           <p class="diag-explain" id="diagBody"></p>
+          <p class="diag-explain" style="margin-bottom:12px;">I got your request. Want to talk now? Message me on WhatsApp and I'll start with your funnel.</p>
+          <p style="margin:0 0 24px;"><a class="btn" href="https://wa.me/923007124422?text=Hi%20Sabir%2C%20I%20just%20asked%20for%20a%20free%20scan.%20My%20funnel%20is%3A%20" target="_blank" rel="noopener"><span>Message Sabir on WhatsApp</span><span class="arrow">→</span></a></p>
           <div class="ask-row">
             <p class="ask-q">Want help actually fixing this — an audit, or hands-on support building it out?</p>
             <div class="ask-buttons">
